@@ -1,0 +1,6 @@
+{
+  "name": "L'Essence",
+  "description": "Une expérience gastronomique d'exception trois étoiles au cœur de Paris. Commandes en ligne, réservations de table et suivi de préparation interactif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
